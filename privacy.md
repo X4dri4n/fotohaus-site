@@ -56,6 +56,8 @@ Vault photos, Live Photos and videos are encrypted with AES-256 in GCM mode usin
 
 **Items waiting to enter the vault.** Items you share to Fotohaus are encrypted as they arrive, with a key that can lock them but not open them, and wait in a folder the app and its share extension use together until you next unlock the vault. They then move into the vault and are removed from that folder. While they wait, someone with your unlocked device and the right tools could see how many there are, how large they are and when they arrived, but not what they are. While an item is being encrypted, iOS keeps a temporary copy for the extension and deletes it when that step ends. The folder is excluded from device backups, like the vault.
 
+**The offer to delete originals.** When shared items reach the vault, Fotohaus offers to delete their originals. Until you answer, it keeps how many items there were and when they were taken (or, for an item with no date of its own, its size in pixels), encrypted with your vault key on this device, so the offer can come back if the vault locks first. It's deleted as soon as you answer, and with the vault.
+
 **Deleting the app deletes the vault**, and anything still waiting to enter it. Vault contents live only in the app's sandbox and are excluded from iCloud and device backups by design. There is no copy anywhere else. Use Export Vault if you want a backup.
 
 ## 5. Planned Connectivity — Not Available in This Version
