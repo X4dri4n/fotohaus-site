@@ -6,7 +6,7 @@ permalink: /privacy
 ---
 
 # Privacy Policy
-Last updated: November 2026
+Last updated: December 2026
 
 ## The short version
 
@@ -30,19 +30,22 @@ Downloads follow whatever you have already set in Settings → Photos → Cellul
 
 ## 3. Photo Library Access
 
-Fotohaus uses Apple's PhotoKit framework to access your photo library. It does three things with that access, and you initiate all three:
+Fotohaus uses Apple's PhotoKit framework to access your photo library. It does four things with that access, and you initiate all four:
 
 - **Reads** your photos and videos, to display and organize them
-- **Deletes** an original from your library, when you move a photo into the vault, or when you choose originals to delete after sharing photos to the vault. iOS always asks you to confirm this, and that confirmation cannot be suppressed by the app
-- **Creates** a new photo in your library, when you restore an item from the vault
+- **Changes** an item when you give it a heart or take it away, a photo when you choose Overwrite Original in the editor, and an album when you rename it or add or remove photos. Photos can undo an edited photo with Revert
+- **Deletes** a photo or video when you delete it in the Gallery, move it into the vault, or choose it under Delete Originals after sharing. iOS always asks you to confirm this, and that confirmation cannot be suppressed by the app. It deletes an album when you delete it in the Gallery, or choose that when you move it into the vault. An album's photos are never deleted with it
+- **Creates** a new item in your library when you save an edited copy or restore something from the vault, and an album in Photos when you make one in the Gallery, add your Fotohaus albums to Photos, or restore a vault album there
 
 All of this happens on your device.
+
+**Access is your choice.** The vault works without it. With the Gallery off, Fotohaus reads your library only when a vault action needs to: for the details of a photo you import, to find originals you may want to delete after sharing, and to check and file what you restore.
 
 **Sharing into the vault.** Fotohaus also appears in the iOS Share Sheet. If you choose it, iOS hands it only the items you selected. This part of the app, its share extension, has no access to your photo library and can't read, change or delete anything in it. It uses none of the access described above.
 
 **One consequence worth knowing:** if you have iCloud Photos enabled, restoring an item from the vault puts it back into your library, where iCloud will sync it as it would any other photo. Moving something into the vault takes it out of that sync; restoring it puts it back in.
 
-**What the app records about your library.** Albums you create in Fotohaus are kept in the app's own database, not in your photo library. For each one it stores the name you gave it, its position in the list, and — for every photo in it — the identifier iOS assigns that photo. These records are not encrypted. They describe photos that are sitting unencrypted in your photo library anyway, so encrypting them would protect nothing; what matters is that they never leave your device, and they don't. Album names are the one piece of text here you wrote yourself, so if you would not want an album called by its name to be readable by someone with your unlocked phone and the right tools, name it something else. Albums *inside* the vault are a separate thing and are encrypted — see section 4.
+**What the app records about your library.** With Full access, the albums in the Gallery are the ones in Photos, and Fotohaus keeps no record of them. If you use iCloud Photos, they sync like everything else in it. With Limited access, albums you create in Fotohaus are kept in the app's own database, not in your photo library, until you add them to Photos. For each one it stores the name you gave it, its position in the list, and — for every photo in it — the identifier iOS assigns that photo. These records are not encrypted. They describe photos that are sitting unencrypted in your photo library anyway, so encrypting them would protect nothing; what matters is that they never leave your device, and they don't. Album names are the one piece of text here you wrote yourself, so if you would not want an album called by its name to be readable by someone with your unlocked phone and the right tools, name it something else. Albums *inside* the vault are a separate thing and are encrypted — see section 4.
 
 Earlier versions also cached a place name and coordinates for each geotagged photo so you could search by city. That was removed: looking a place name up meant sending your photo's coordinates to Apple's geocoding service, which contradicted this policy's first sentence. Search by place name is gone with it, and the app deletes any rows an earlier version had written.
 
